@@ -1,4 +1,4 @@
-Hello Open Source friends, 
+Hello Open Source Umbraco friends, 
 
 **First, the groveling...**
 
