@@ -8,7 +8,7 @@ How did uLocate get to this sorry state? Well, I could give all manner of excuse
 
 I take full responsibility for this, and am specifically referring to the "back-end" code. The work done on the Umbraco UI portion is outside of this shame, and was not written by myself at all.
 
-So I am hereby humbling asking for serious assistance with this project. It has the potential to be great - but not if driven by solely by myself at this time. 
+So I am hereby humbly asking for serious assistance with this project. It has the potential to be great - but not if driven solely by myself at this time. 
 
 **What does it need?**
 
